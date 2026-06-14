@@ -1,0 +1,27 @@
+name: BlockBlast
+options:
+  bundleIdPrefix: com.blockblast
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16"
+targets:
+  BlockBlast:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/BlockBlast
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blockblast.app
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    info:
+      path: Sources/BlockBlast/Info.plist
+      properties:
+        CFBundleDisplayName: Block Blast
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
